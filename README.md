@@ -1,6 +1,8 @@
 # Wazuh Home Lab: Windows Endpoint Monitoring & Detection
 
-A hands-on cybersecurity home lab built with **Wazuh**, **Ubuntu Server**, and a **Windows 10 endpoint**. The project focuses on endpoint telemetry collection, custom detection rules, and investigation of Windows security events.
+A cybersecurity home lab built with Wazuh, Ubuntu Server, and a Windows 10 endpoint. The project focuses on endpoint telemetry collection, endpoint detection, custom detection rules, and investigation of Windows security events.
+
+This lab demonstrates how endpoint activity is collected by the Wazuh agent, analyzed by the Wazuh Manager, and presented through the Wazuh Dashboard for security monitoring and investigation.
 
 ## Goals
 - Deploy Wazuh in a virtualized Ubuntu Server environment.
@@ -15,11 +17,11 @@ A hands-on cybersecurity home lab built with **Wazuh**, **Ubuntu Server**, and a
 ```text
 Windows 10 endpoint
   └─ Wazuh agent collects configured event data
-       │ VirtualBox network forwarding
+       │ VirtualBox port forwarding
        ▼
 Ubuntu Server VM
   ├─ Wazuh Manager: receives events and evaluates rules
-  ├─ Wazuh Indexer: stores searchable data
+  ├─ Wazuh Indexer: stores and indexes searchable data
   └─ Wazuh Dashboard: investigation interface
        ▼
 Analyst reviews events, alerts, and findings
@@ -81,10 +83,9 @@ The vulnerability-scanner feed also experienced a database checksum error. The s
 - `rules/` — custom detection rule documentation.
 
 ## Security and privacy
-This is a learning lab, not a production SOC deployment. Do not commit passwords, API keys, tokens, raw endpoint logs, VM disks, backups, or unreviewed configuration files. Sanitize screenshots and examples before publishing.
+This is a learning lab, not a production SOC deployment. Do not commit passwords, API keys, tokens, raw endpoint logs, virtual machine disks, backups, or unreviewed configuration files. Sanitize screenshots, logs, and configuration examples before publishing.
 
 ## Project status
-Core lab deployment, endpoint connectivity, key monitoring tests, and custom rule validation are complete. Documentation and SOC investigation practice are ongoing. Vulnerability-feed health should continue to be monitored.
-
+Core lab deployment, Windows endpoint connectivity, endpoint monitoring tests, and custom detection rule validation are complete. Documentation, screenshot organization, and SOC investigation practice are ongoing. Vulnerability-feed health will continue to be monitored as part of ongoing lab maintenance.
 ## Author
-Cybersecurity home lab project by a recent Rutgers University graduate.
+Dylan Prophete
