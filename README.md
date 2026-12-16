@@ -123,6 +123,9 @@ The vulnerability-scanner feed also experienced a database checksum error. The s
 - `rules/` — custom detection rule documentation.
 - `screenshots/` — visual evidence grouped by monitoring category.
 
+## Future Development
+This is my first hands-on SIEM home lab project, and I'm using it as a foundation so I can continue to develop my skills. I plan to build additional projects, explore more detection and threat-hunting techniques, and expand my experience with security tools and technologies.
+
 ## Security and privacy
 This is a learning lab, not a production SOC deployment. Do not commit passwords, API keys, tokens, raw endpoint logs, virtual machine disks, backups, or unreviewed configuration files. Sanitize screenshots, logs, and configuration examples before publishing.
 
