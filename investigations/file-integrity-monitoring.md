@@ -10,20 +10,20 @@ Verify that Wazuh File Integrity Monitoring (FIM) detects file changes in config
 - **Wazuh agent:** `Windows-PC` (agent ID `001`)
 - **Wazuh Manager:** Running on an Ubuntu Server virtual machine
 - **Feature:** Wazuh File Integrity Monitoring (Syscheck)
-- **Test directory:** `C:\\Users\\dapge\\Desktop\\Wazuh-FIM-Demo`
+- **Test directory:** `C:\Users\dapge\Desktop\Wazuh-FIM-Demo`
 
 ## Configuration
 
 The Windows agent was configured to monitor the test directory in real time:
 
 ```xml
-<directories check_all="yes" realtime="yes">C:\\Users\\dapge\\Desktop\\Wazuh-FIM-Demo</directories>
+<directories check_all="yes" realtime="yes">C:\Users\dapge\Desktop\Wazuh-FIM-Demo</directories>
 ```
 
 A second test directory was also configured:
 
 ```xml
-<directories check_all="yes" realtime="yes">C:\\Users\\dapge\\Wazuh-FIM-Test</directories>
+<directories check_all="yes" realtime="yes">C:\Users\dapge\Wazuh-FIM-Test</directories>
 ```
 
 The `check_all="yes"` option enables checks across the configured file attributes, while `realtime="yes"` enables real-time monitoring for changes in the directory.
