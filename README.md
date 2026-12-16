@@ -102,6 +102,7 @@ The screenshots below show selected evidence from the lab. Additional screenshot
 ## Example investigations
 - [PowerShell Event ID 4103](investigations/powershell-4103.md)
 - [Windows authentication events](investigations/windows-authentication.md)
+- [File Integrity Monitoring (FIM)](investigations/file-integrity-monitoring.md)
 - [Lab architecture and data flow](docs/architecture.md)
 - [Custom detection rules](rules/README.md)
 
