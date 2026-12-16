@@ -8,7 +8,7 @@ Verify that PowerShell Module Logging events from the Windows endpoint are colle
 
 - **Endpoint:** Windows 10
 - **Wazuh agent:** `Windows-PC` (agent ID `001`)
-- **Wazuh Manager:** Running on an Ubuntu Server virtual machine
+- **Wazuh Manager:** Running on an Ubuntu virtual machine
 - **Log source:** Windows PowerShell event channel
 - **Event ID:** `4103` — PowerShell Module Logging
 
