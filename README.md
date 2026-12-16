@@ -59,6 +59,46 @@ The Wazuh agent is the endpoint data collector. Windows does not forward events 
 
 Wazuh rule levels indicate alert priority; they do not prove that an event is malicious.
 
+## Screenshot evidence
+
+The screenshots below show selected evidence from the lab. Additional screenshots and event details are organized in the `screenshots/` directory.
+
+### Lab overview
+
+![Wazuh dashboard](screenshots/overview/Dashboard.png)
+
+![Windows endpoint overview](screenshots/overview/endpoint.png)
+
+### PowerShell monitoring
+
+**Event ID 4103 — custom rule 100500**
+
+![PowerShell Event ID 4103](screenshots/powershell/100500-4103.png)
+
+**Event ID 4104 — built-in rule 91816**
+
+![PowerShell Event ID 4104](screenshots/powershell/91816-4104.png)
+
+### Task Scheduler monitoring
+
+**Custom rule 100501 — task updated (Event ID 140)**
+
+![Task Scheduler rule 100501](screenshots/task-scheduler/100501.png)
+
+**Custom rule 100502 — task launched process (Event ID 129)**
+
+![Task Scheduler rule 100502](screenshots/task-scheduler/100502.png)
+
+### Windows authentication monitoring
+
+**Event ID 4625 — failed logon**
+
+![Windows failed logon event](screenshots/authentication/4625.png)
+
+### File Integrity Monitoring
+
+![File Integrity Monitoring test](screenshots/FIM/FIM%20Test.png)
+
 ## Example investigations
 - [PowerShell Event ID 4103](investigations/powershell-4103.md)
 - [Windows authentication events](investigations/windows-authentication.md)
@@ -81,11 +121,13 @@ The vulnerability-scanner feed also experienced a database checksum error. The s
 - `docs/` — architecture and project notes.
 - `investigations/` — example alert investigations.
 - `rules/` — custom detection rule documentation.
+- `screenshots/` — visual evidence grouped by monitoring category.
 
 ## Security and privacy
 This is a learning lab, not a production SOC deployment. Do not commit passwords, API keys, tokens, raw endpoint logs, virtual machine disks, backups, or unreviewed configuration files. Sanitize screenshots, logs, and configuration examples before publishing.
 
 ## Project status
 Core lab deployment, Windows endpoint connectivity, endpoint monitoring tests, and custom detection rule validation are complete. Documentation, screenshot organization, and SOC investigation practice are ongoing. Vulnerability-feed health will continue to be monitored as part of ongoing lab maintenance.
+
 ## Author
 Dylan Prophete
